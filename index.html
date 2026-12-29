@@ -746,12 +746,12 @@
       <div class="fg"><label>Anything else we should know about your IT challenges?</label>
         <textarea name="notes" placeholder="Tickets piling up, an upcoming office move, a security worry, a project that's stalled…"></textarea></div>
       <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send to ResolveCloud team</button>
-      <p class="muted" style="font-size:.82rem;text-align:center;margin:14px 0 0">Submitting opens your email app with the details pre-filled, addressed to ResolveCloud24x7@gmail.com.</p>
+      <p class="muted" style="font-size:.82rem;text-align:center;margin:14px 0 0">Submitting opens your email app with the details pre-filled, addressed to info@resolve-cloud.com.</p>
     </form>
     <div class="form-success" id="bookSuccess">
       <div class="ic">__CHKBIG__</div>
       <h2>Thanks, your details are ready to send</h2>
-      <p class="muted">Your email app should have opened with everything filled in. Just press send and the ResolveCloud team will be in touch shortly. If nothing opened, email us directly at <a class="grad-text" href="mailto:ResolveCloud24x7@gmail.com" style="font-weight:600">ResolveCloud24x7@gmail.com</a>.</p>
+      <p class="muted">Your email app should have opened with everything filled in. Just press send and the ResolveCloud team will be in touch shortly. If nothing opened, email us directly at <a class="grad-text" href="mailto:info@resolve-cloud.com" style="font-weight:600">info@resolve-cloud.com</a>.</p>
       <button class="btn btn-ghost" id="bookAgain" style="margin-top:10px">Submit another enquiry</button>
     </div>
   </section>
@@ -790,7 +790,7 @@
       <div>
         <div class="logo" data-go="home" style="margin-bottom:14px"><span class="tile">RC</span><span class="word"><b>Resolve</b><span class="grad-text">Cloud</span></span></div>
         <p class="muted" style="max-width:380px">Enterprise-Grade IT, delivered worldwide. 15+ years of combined experience giving businesses of any size a complete IT function, without enterprise hiring costs.</p>
-        <p class="muted" style="font-size:.9rem"><a href="mailto:ResolveCloud24x7@gmail.com" class="grad-text" style="font-weight:600">ResolveCloud24x7@gmail.com</a></p>
+        <p class="muted" style="font-size:.9rem"><a href="mailto:info@resolve-cloud.com" class="grad-text" style="font-weight:600">info@resolve-cloud.com</a></p>
       </div>
       <div>
         <h5>Services</h5>
@@ -912,7 +912,7 @@ bookForm.addEventListener('submit',e=>{
   L.push(f.get('notes')||'(none)');
   const subject='ResolveCloud enquiry, '+(f.get('company')||'New enquiry');
   const body=L.join('\r\n');
-  window.location.href='mailto:ResolveCloud24x7@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  window.location.href='mailto:info@resolve-cloud.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   bookForm.style.display='none';
   document.getElementById('bookSuccess').style.display='block';
   window.scrollTo(0,0);
@@ -1710,7 +1710,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
     gradRect(M,H-44,CW,2,56);
     doc.setFont('helvetica','normal');doc.setFontSize(8);setC([150,160,200]);
     doc.text('ResolveCloud · Email security report',M,H-28);
-    doc.text('ResolveCloud24x7@gmail.com',W-M,H-28,{align:'right'});
+    doc.text('info@resolve-cloud.com',W-M,H-28,{align:'right'});
   }
   function newPage(){doc.addPage();pageBg();header();footer();y=86;}
   function ensure(h){if(y+h>BOTTOM)newPage();}
@@ -1823,7 +1823,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
   doc.setFont('helvetica','normal');doc.setFontSize(11);setC([22,26,42]);
   doc.text('ResolveCloud can lock this down and keep it that way.',M+26,y+54);
   doc.setFont('helvetica','bold');doc.setFontSize(11);setC([10,14,26]);
-  doc.text('ResolveCloud24x7@gmail.com',W-M-26,y+54,{align:'right'});
+  doc.text('info@resolve-cloud.com',W-M-26,y+54,{align:'right'});
   y+=bh+16;
   para('Disclaimer: This report is a passive scan of publicly available DNS records (via Cloudflare and Google DNS-over-HTTPS) plus public RDAP. We do not log in to your systems, test passwords, or store your results. A high score indicates good basic hygiene but is not a guarantee against all cyber threats. For a comprehensive assessment, book a review with ResolveCloud.',{size:8,color:DIM,lh:11});
 
@@ -1852,7 +1852,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
 <script>
 /* ================= LIVE CHAT (FAQ ASSISTANT) ================= */
 (function(){
-  var EMAIL='ResolveCloud24x7@gmail.com';
+  var EMAIL='info@resolve-cloud.com';
   // Each entry: keywords to match + the answer. book:true adds a "Book a call" button.
   var FAQS=[
     {k:['what do you do','what do you offer','services','what services','offer','help with','what can you'],
