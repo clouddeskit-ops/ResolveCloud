@@ -4,13 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>ResolveCloud, Enterprise-Grade IT, delivered worldwide.</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%277%27%20fill%3D%27%230b1b44%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%20Narrow%2CArial%2Csans-serif%27%20font-weight%3D%27700%27%20font-size%3D%2731%27%20fill%3D%27%23fff%27%3ERC%3C/text%3E%3C/svg%3E" />
 <meta name="description" content="ResolveCloud delivers enterprise-grade IT for businesses worldwide. 15+ years of combined experience across managed IT, dedicated offshore IT talent and co-managed IT, and a free email security report. Enterprise IT without enterprise hiring costs." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <style>
   :root{
-    /* ---- new light design system (Sora + Nunito Sans, blue/teal) ---- */
+    
     --bg:oklch(98% 0.012 70);
     --surface:#ffffff;
     --surface-2:oklch(97% 0.012 70);
@@ -43,22 +44,22 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:'Nunito Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  body{margin:0;font-family:'Sofia Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);
     line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
     background:
       radial-gradient(46% 40% at 88% -4%,color-mix(in oklch,var(--accent-2) 22%,transparent),transparent 60%),
       radial-gradient(42% 38% at 6% 12%,color-mix(in oklch,var(--accent) 16%,transparent),transparent 62%)}
-  h1,h2,h3,h4,h5{font-family:'Sora',sans-serif;line-height:1.15;letter-spacing:-.01em;margin:0 0 .4em;font-weight:700}
+  h1,h2,h3,h4,h5{font-family:'Sofia Sans Condensed',sans-serif;line-height:1.15;letter-spacing:-.01em;margin:0 0 .4em;font-weight:700}
   a{color:inherit;text-decoration:none}
   p{margin:0 0 1rem}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:1}
   .grad-text{background:var(--aurora);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Sora',sans-serif;
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Sofia Sans Condensed',sans-serif;
     font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
     border:1px solid var(--line);background:var(--surface);padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-sm)}
   .muted{color:var(--muted)}
-  .btn{display:inline-flex;align-items:center;gap:9px;font-family:'Sora',sans-serif;font-weight:700;
+  .btn{display:inline-flex;align-items:center;gap:9px;font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;
     font-size:.95rem;padding:13px 26px;border-radius:999px;cursor:pointer;border:1.5px solid transparent;
     transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border-color .2s;white-space:nowrap}
   .btn:hover{transform:translateY(-2px)}
@@ -72,11 +73,11 @@
   header .wrap{max-width:1240px}
   .logo{display:flex;align-items:center;gap:11px;cursor:pointer}
   .logo .tile{width:38px;height:38px;border-radius:11px;background:var(--accent);display:grid;place-items:center;
-    font-family:'Sora',sans-serif;font-weight:700;color:var(--accent-ink);font-size:.95rem;box-shadow:var(--shadow-sm)}
-  .logo .word{font-family:'Sora',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;color:var(--ink)}
+    font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;color:var(--accent-ink);font-size:.95rem;box-shadow:var(--shadow-sm)}
+  .logo .word{font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;color:var(--ink)}
   .logo .word b{font-weight:700}
   .nav-links{display:flex;align-items:center;gap:2px}
-  .nav-links a{position:relative;font-family:'Sora',sans-serif;font-size:.83rem;font-weight:600;color:var(--muted);
+  .nav-links a{position:relative;font-family:'Sofia Sans Condensed',sans-serif;font-size:.83rem;font-weight:600;color:var(--muted);
     white-space:nowrap;padding:9px 13px;border-radius:999px;transition:color .15s,background .15s,box-shadow .15s}
   .nav-links a:hover{color:var(--ink);background:var(--surface)}
   .nav-links a.active{color:var(--ink);background:var(--surface);box-shadow:var(--shadow-sm)}
@@ -94,7 +95,7 @@
   .hero .halo{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:460px;height:460px;
     background:radial-gradient(circle,color-mix(in oklch,var(--accent) 22%,transparent),transparent 62%);filter:blur(26px);z-index:0;pointer-events:none}
   .hero .tile-xl{width:82px;height:82px;border-radius:22px;background:var(--accent);display:inline-grid;place-items:center;
-    font-family:'Sora',sans-serif;font-weight:700;color:var(--accent-ink);font-size:2rem;margin-bottom:26px;
+    font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;color:var(--accent-ink);font-size:2rem;margin-bottom:26px;
     box-shadow:0 18px 40px -16px color-mix(in oklch,var(--accent) 70%,transparent);position:relative;z-index:1}
   .hero h1{font-size:clamp(2.3rem,5.4vw,3.6rem);position:relative;z-index:1;color:var(--ink)}
   .hero .sub{font-size:1.16rem;color:var(--muted);max-width:600px;margin:18px auto 32px;position:relative;z-index:1}
@@ -110,7 +111,7 @@
   .ic{width:48px;height:48px;border-radius:14px;background:var(--accent);
     display:grid;place-items:center;margin-bottom:16px;color:var(--accent-ink)}
   .ic svg{width:23px;height:23px}
-  .card-link{display:inline-flex;align-items:center;gap:7px;font-family:'Sora',sans-serif;font-weight:700;color:var(--accent);margin-top:6px;cursor:pointer}
+  .card-link{display:inline-flex;align-items:center;gap:7px;font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;color:var(--accent);margin-top:6px;cursor:pointer}
   .card-link:hover{color:var(--accent-2)}
   .sec-head{max-width:720px;margin-bottom:38px}
   .sec-head.center{margin-left:auto;margin-right:auto}
@@ -130,17 +131,17 @@
   .calc{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:34px;overflow:hidden;box-shadow:var(--shadow)}
   .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
   .calc-controls .fgc{margin-bottom:26px}
-  .calc-controls label{display:block;font-family:'Sora',sans-serif;font-weight:600;font-size:.92rem;margin-bottom:10px;color:var(--ink)}
-  .calc-controls select{width:100%;background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:13px 15px;color:var(--ink);font-family:'Nunito Sans',sans-serif;font-size:1rem;outline:none}
+  .calc-controls label{display:block;font-family:'Sofia Sans Condensed',sans-serif;font-weight:600;font-size:.92rem;margin-bottom:10px;color:var(--ink)}
+  .calc-controls select{width:100%;background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:13px 15px;color:var(--ink);font-family:'Sofia Sans',system-ui,sans-serif;font-size:1rem;outline:none}
   .calc-controls select:focus{border-color:var(--accent)}
-  .slider-val{font-family:'Sora',sans-serif;font-weight:700;color:var(--accent);font-size:1.05rem}
+  .slider-val{font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;color:var(--accent);font-size:1.05rem}
   input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;
     background:linear-gradient(90deg,var(--accent),var(--accent-2));outline:none;margin-top:4px}
   input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;
     background:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);border:3px solid var(--accent)}
   input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;cursor:pointer;border:3px solid var(--accent)}
   .seg{display:inline-flex;background:var(--surface-2);border:1px solid var(--line-2);border-radius:12px;padding:4px;gap:4px}
-  .seg button{font-family:'Sora',sans-serif;font-weight:600;font-size:.9rem;border:none;background:transparent;color:var(--muted);padding:9px 16px;border-radius:9px;cursor:pointer;transition:all .15s}
+  .seg button{font-family:'Sofia Sans Condensed',sans-serif;font-weight:600;font-size:.9rem;border:none;background:transparent;color:var(--muted);padding:9px 16px;border-radius:9px;cursor:pointer;transition:all .15s}
   .seg button.on{background:var(--accent);color:var(--accent-ink)}
   .calc-out{background:var(--surface-2);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
   .calc-meta{color:var(--muted);font-size:.9rem;margin-bottom:18px}
@@ -150,12 +151,12 @@
   .calc-row.inhouse{background:color-mix(in oklch,var(--fail) 8%,var(--surface));border-color:color-mix(in oklch,var(--fail) 24%,transparent)}
   .calc-row.rc{background:var(--accent-soft);border-color:var(--line-2)}
   .calc-row .lab{font-size:.88rem;color:var(--muted)}
-  .calc-row .lab b{display:block;color:var(--ink);font-family:'Sora',sans-serif;font-size:1rem;margin-bottom:2px}
-  .calc-row .amt{font-family:'Sora',sans-serif;font-weight:700;font-size:1.5rem;white-space:nowrap;color:var(--ink)}
+  .calc-row .lab b{display:block;color:var(--ink);font-family:'Sofia Sans Condensed',sans-serif;font-size:1rem;margin-bottom:2px}
+  .calc-row .amt{font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;font-size:1.5rem;white-space:nowrap;color:var(--ink)}
   .calc-row.inhouse .amt{color:var(--fail)}
   .calc-row.rc .amt{background:var(--aurora);-webkit-background-clip:text;background-clip:text;color:transparent}
   .savings{margin-top:auto;text-align:center;padding:18px;border-radius:14px;background:color-mix(in oklch,var(--pass) 10%,var(--surface));border:1px solid color-mix(in oklch,var(--pass) 26%,transparent)}
-  .savings .big{font-family:'Sora',sans-serif;font-weight:700;font-size:2rem;color:var(--pass);line-height:1}
+  .savings .big{font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;font-size:2rem;color:var(--pass);line-height:1}
   .savings .sub{color:var(--muted);font-size:.9rem;margin-top:4px}
   .savings.flip{background:var(--accent-soft);border-color:var(--line-2)}
   .savings.flip .big{color:var(--accent);font-size:1.15rem}
@@ -167,7 +168,7 @@
   .band .btn-primary:hover{background:var(--surface)}
   .band .halo{display:none !important}
   .scan-box{max-width:680px;margin:0 auto;background:var(--surface);border:1px solid var(--line-2);border-radius:999px;padding:8px;display:flex;gap:10px;flex-wrap:wrap;box-shadow:var(--shadow)}
-  .scan-box input{flex:1;min-width:200px;background:transparent;border:none;outline:none;color:var(--ink);font-size:1.05rem;padding:14px 20px;font-family:'Nunito Sans',sans-serif}
+  .scan-box input{flex:1;min-width:200px;background:transparent;border:none;outline:none;color:var(--ink);font-size:1.05rem;padding:14px 20px;font-family:'Sofia Sans',system-ui,sans-serif}
   .scan-box input::placeholder{color:var(--muted-2)}
   .scan-err{color:var(--fail);font-weight:600;margin-top:14px;text-align:center}
   .trust{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;margin-top:26px;color:var(--muted);font-size:.9rem}
@@ -175,7 +176,7 @@
   .trust svg{width:16px;height:16px;color:var(--accent)}
   /* ---- platform logo marquee ---- */
   .logos-band{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface);position:relative;z-index:1}
-  .logos-cap{text-align:center;color:var(--muted-2);font-family:'Sora',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 26px}
+  .logos-cap{text-align:center;color:var(--muted-2);font-family:'Sofia Sans Condensed',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 26px}
   .marquee{position:relative;overflow:hidden;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
     mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
@@ -184,13 +185,13 @@
   .logo-item{display:inline-flex;align-items:center;gap:11px;flex:none;opacity:.82;filter:grayscale(.15);transition:opacity .25s,filter .25s}
   .logo-item:hover{opacity:1;filter:none}
   .logo-item svg{height:30px;width:auto;display:block}
-  .logo-item .lw{font-family:'Sora',sans-serif;font-weight:600;font-size:1.02rem;color:var(--ink);white-space:nowrap;letter-spacing:-.01em}
+  .logo-item .lw{font-family:'Sofia Sans Condensed',sans-serif;font-weight:600;font-size:1.02rem;color:var(--ink);white-space:nowrap;letter-spacing:-.01em}
   @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   @media(prefers-reduced-motion:reduce){
     .marquee{-webkit-mask-image:none;mask-image:none}
     .marquee-track{animation:none;flex-wrap:wrap;justify-content:center;width:auto;gap:30px 46px}
   }
-  .free-badge{display:inline-flex;align-items:center;gap:8px;background:color-mix(in oklch,var(--pass) 12%,var(--surface));border:1px solid color-mix(in oklch,var(--pass) 30%,transparent);color:var(--pass);font-family:'Sora',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+  .free-badge{display:inline-flex;align-items:center;gap:8px;background:color-mix(in oklch,var(--pass) 12%,var(--surface));border:1px solid color-mix(in oklch,var(--pass) 30%,transparent);color:var(--pass);font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
   .progress-wrap{max-width:520px;margin:40px auto;text-align:center}
   .pulse{width:88px;height:88px;margin:0 auto 26px;border-radius:50%;border:3px solid color-mix(in oklch,var(--accent) 30%,transparent);display:grid;place-items:center;color:var(--accent);animation:pulse 1.6s ease-in-out infinite;background:var(--surface)}
   .pulse svg{width:34px;height:34px}
@@ -199,7 +200,7 @@
   .bar > i{display:block;height:100%;width:0;background:var(--aurora);transition:width .15s linear}
   .score-grid{display:grid;grid-template-columns:280px 1fr;gap:22px;margin-bottom:40px}
   .score-card{border-radius:20px;padding:34px;border:1px solid var(--line-2);background:var(--surface);text-align:center;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-sm)}
-  .grade{font-family:'Sora',sans-serif;font-size:5rem;font-weight:800;line-height:1}
+  .grade{font-family:'Sofia Sans Condensed',sans-serif;font-size:5rem;font-weight:800;line-height:1}
   .sev-pills{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
   .pill{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:12px;font-weight:700;font-size:.92rem;border:1px solid}
   .pill.high{background:color-mix(in oklch,var(--fail) 10%,var(--surface));color:var(--fail);border-color:color-mix(in oklch,var(--fail) 30%,transparent)}
@@ -225,7 +226,7 @@
   .check-top h4{margin:0;font-size:1.05rem;color:var(--ink)}
   .check .plain{color:var(--muted);font-size:.95rem;margin:0 0 14px}
   .check-detail{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:18px}
-  .check-detail h5{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin:0 0 7px;font-family:'Sora',sans-serif}
+  .check-detail h5{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin:0 0 7px;font-family:'Sofia Sans Condensed',sans-serif}
   .check-detail p{margin:0;font-size:.95rem}
   .rec{font-family:var(--mono);font-size:.8rem;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin-top:10px;word-break:break-all}
   .kv{width:100%;border-collapse:collapse;margin-top:10px;font-size:.85rem}
@@ -235,10 +236,10 @@
   .gloss{display:grid;grid-template-columns:1fr 1fr;gap:18px 30px}
   .form-card{max-width:760px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:38px;box-shadow:var(--shadow)}
   .fg{margin-bottom:20px}
-  .fg label{display:block;font-family:'Sora',sans-serif;font-weight:600;font-size:.92rem;margin-bottom:8px;color:var(--ink)}
+  .fg label{display:block;font-family:'Sofia Sans Condensed',sans-serif;font-weight:600;font-size:.92rem;margin-bottom:8px;color:var(--ink)}
   .fg .req{color:var(--fail)}
   .fg input[type=text],.fg input[type=email],.fg input[type=tel],.fg input[type=number],.fg select,.fg textarea{
-    width:100%;background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:13px 15px;color:var(--ink);font-family:'Nunito Sans',sans-serif;font-size:1rem;outline:none;transition:border-color .15s,box-shadow .15s}
+    width:100%;background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:13px 15px;color:var(--ink);font-family:'Sofia Sans',system-ui,sans-serif;font-size:1rem;outline:none;transition:border-color .15s,box-shadow .15s}
   .fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in oklch,var(--accent) 16%,transparent)}
   .fg textarea{min-height:110px;resize:vertical}
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -253,7 +254,7 @@
   @media(max-width:1024px){.foot-grid{grid-template-columns:1fr 1fr;gap:26px}}
   .foot-grid a{color:var(--muted);font-size:.94rem;display:block;padding:4px 0;cursor:pointer}
   .foot-grid a:hover{color:var(--accent)}
-  .foot-grid h5{font-family:'Sora',sans-serif;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin:0 0 12px}
+  .foot-grid h5{font-family:'Sofia Sans Condensed',sans-serif;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin:0 0 12px}
   .foot-bottom{border-top:1px solid var(--line);padding-top:22px;color:var(--muted-2);font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   @media(max-width:1100px){
     .g4{grid-template-columns:repeat(2,1fr)}
@@ -273,9 +274,9 @@
   }
 
   /* ---- live chat assistant ---- */
-  #rc-chat{position:fixed;right:22px;bottom:22px;z-index:120;font-family:'Nunito Sans',system-ui,sans-serif}
+  #rc-chat{position:fixed;right:22px;bottom:22px;z-index:120;font-family:'Sofia Sans',system-ui,sans-serif}
   #rc-chat-toggle{display:flex;align-items:center;gap:9px;border:none;cursor:pointer;padding:13px 20px 13px 16px;
-    border-radius:999px;background:var(--accent);color:var(--accent-ink);font-family:'Sora',sans-serif;font-weight:700;font-size:.92rem;
+    border-radius:999px;background:var(--accent);color:var(--accent-ink);font-family:'Sofia Sans Condensed',sans-serif;font-weight:700;font-size:.92rem;
     box-shadow:0 14px 30px -12px color-mix(in oklch,var(--accent) 70%,transparent);transition:transform .18s,box-shadow .18s}
   #rc-chat-toggle:hover{transform:translateY(-2px);box-shadow:0 18px 38px -12px color-mix(in oklch,var(--accent) 75%,transparent)}
   #rc-chat-toggle svg{width:20px;height:20px}
@@ -287,7 +288,7 @@
   #rc-chat-panel[hidden]{display:none}
   .rc-chat-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:var(--accent-soft);border-bottom:1px solid var(--line)}
   .rc-chat-id{display:flex;align-items:center;gap:10px}
-  .rc-chat-id b{font-family:'Sora',sans-serif;font-size:.94rem;display:block;line-height:1.2;color:var(--ink)}
+  .rc-chat-id b{font-family:'Sofia Sans Condensed',sans-serif;font-size:.94rem;display:block;line-height:1.2;color:var(--ink)}
   .rc-chat-id small{color:var(--muted);font-size:.74rem}
   .rc-chat-dot{width:9px;height:9px;border-radius:50%;background:var(--pass);box-shadow:0 0 0 3px color-mix(in oklch,var(--pass) 20%,transparent);flex:none}
   #rc-chat-close{background:none;border:none;color:var(--muted);font-size:1.05rem;cursor:pointer;padding:4px 6px;border-radius:8px;line-height:1}
@@ -299,7 +300,7 @@
   .rc-msg a{color:var(--accent);font-weight:700}
   .rc-msg.user a{color:var(--accent-ink);text-decoration:underline}
   .rc-book{align-self:flex-start;margin-top:-3px;border:1px solid var(--line-2);background:var(--accent-soft);color:var(--ink);
-    font-family:'Sora',sans-serif;font-weight:600;font-size:.82rem;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .15s}
+    font-family:'Sofia Sans Condensed',sans-serif;font-weight:600;font-size:.82rem;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .15s}
   .rc-book:hover{background:var(--accent-tint)}
   .rc-typing{align-self:flex-start;display:flex;gap:4px;padding:12px 14px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;border-bottom-left-radius:5px}
   .rc-typing span{width:7px;height:7px;border-radius:50%;background:var(--muted-2);animation:rcbounce 1s infinite}
@@ -320,7 +321,142 @@
     #rc-chat-panel{width:calc(100vw - 28px);height:calc(100vh - 90px)}
   }
 
-  </style>
+  
+  /* ================= THEME LAYER: shared structure ================= */
+  body::before,.halo{display:none!important}
+  .grad-text{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit}
+  a.grad-text{text-decoration:underline;text-underline-offset:3px}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+  .page{animation:none}
+  .btn:hover,.card:hover,#rc-chat-toggle:hover{transform:none}
+  .btn,.card,.card:hover,.btn-primary,.btn-primary:hover,.plan,.group,.score-card,.form-success,ul.feat li,.scan-box,.form-card,#rc-chat-toggle,#rc-chat-toggle:hover{box-shadow:none}
+  .page>section.wrap{padding-top:var(--gap)!important;padding-bottom:0!important}
+  #page-security>section.wrap+section.wrap,#page-managed>section.wrap:nth-child(2),#page-comanaged>section.wrap:nth-child(2),#page-about>section.wrap:nth-child(2){padding-top:44px!important}
+  .center{text-align:left}
+  .page .center,.page .center .lead{margin-left:0!important;margin-right:0!important}
+  .page h1{font-size:var(--h1)!important;margin:0 0 22px!important;max-width:17ch;text-wrap:balance}
+  .page h2{text-wrap:balance}
+  .page .sec-head h2,.page .g2 h2{font-size:var(--h2)!important;margin-top:0!important}
+  .lead{font-size:1.16rem;max-width:62ch;color:var(--ink)}
+  ul.feat{gap:0}
+  ul.feat li{background:none;border:0;border-radius:0;padding:10px 0}
+  ul.feat li .chk,ul.feat li:nth-child(even) .chk{background:none;color:var(--accent);width:20px;height:20px;margin-top:3px;border-radius:0}
+  ul.feat li .chk svg{width:18px;height:18px}
+  .free-badge{background:none;border:0;padding:0;text-transform:none;letter-spacing:0;color:var(--accent);font-size:1rem}
+  .free-badge svg{width:18px;height:18px;flex:none}
+  .trust{justify-content:flex-start}
+  .scan-box{margin:0;border-radius:var(--radius);border:2px solid var(--ink);padding:6px;max-width:640px}
+  .scan-err{text-align:left}
+  .form-card{margin:0;padding:0;border:0;background:none;border-radius:0;max-width:720px}
+  .fg input[type=text],.fg input[type=email],.fg input[type=tel],.fg input[type=number],.fg select,.fg textarea,.opt{border-radius:var(--radius);border-color:var(--field)}
+  .form-card>.btn{width:auto!important}
+  .form-card>p.muted{text-align:left!important;font-size:.9rem!important}
+  .logos-band{border:0;background:none;padding:var(--gap) 0 56px}
+  .fg .opt{display:flex;margin:0;font-family:inherit;font-weight:400;font-size:1rem}
+  .nb{white-space:nowrap}
+  .logos-cap{text-align:left;text-transform:none;letter-spacing:0;font-size:1rem;font-weight:500;color:var(--muted);margin-bottom:18px}
+  .marquee{-webkit-mask-image:none;mask-image:none}
+  .marquee-track{animation:none;width:auto;flex-wrap:wrap;gap:22px 44px}
+  .marquee-track [aria-hidden=true]:not(svg){display:none}
+  .logo-item,.logo-item:hover{opacity:1;filter:none}
+  .logo-item svg{height:24px}.logo-item .lw{font-size:.98rem}
+  .foot-grid h5,.check-detail h5{text-transform:none;letter-spacing:0;font-size:1rem;color:var(--ink)}
+  .foot-bottom{color:var(--muted)}
+  .score-card,.plan,.group,.form-success{border-radius:var(--radius)}
+  .bar>i{background:var(--accent)}
+  .pulse{animation:none}
+  #rc-chat-toggle,.rc-book,.rc-chip,#rc-chat-panel,.rc-chat-input input,.rc-chat-input button{border-radius:var(--radius)}
+  .rc-msg,.rc-typing{border-radius:var(--radius)!important}
+  .btn{border-radius:var(--radius)}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .text-link{font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;cursor:pointer}
+  .text-link:hover{text-decoration-thickness:3px}
+  .quick-check label{display:block;font-weight:600;margin-bottom:8px}
+  .quick-check div{display:flex;gap:10px;flex-wrap:wrap}
+  .quick-check input{flex:1 1 220px;min-width:0;font:inherit;padding:13px 15px;border:0;border-radius:var(--radius);background:#fff;color:#111}
+  .nav-links a{padding:9px 12px}
+  @media(max-width:1100px) and (min-width:901px){.nav-links a{padding:9px 7px}}
+  @media(max-width:900px){.opts{grid-template-columns:1fr}}
+
+  /* ================= VERSION C ================= */
+  :root{--bg:#fff;--surface:#fff;--surface-2:#eef4fc;--ink:#0b1b44;--muted:#43507a;--muted-2:#55628a;
+    --accent:#1d4fc4;--accent-2:#1d4fc4;--accent-dark:#143a96;--accent-ink:#fff;--accent-soft:#e7effc;--accent-tint:#d5e3fa;
+    --line:#cbd7ec;--line-2:#aebfdd;--field:#7185ac;--focus:#f08a24;
+    --radius:4px;--maxw:1200px;--gap:100px;--h1:min(clamp(3.3rem,8.4vw,7.2rem),13.2vw);--h2:clamp(2.3rem,4.6vw,3.9rem)}
+
+  body{font-size:1.09rem}
+  h1,h2,h3{font-weight:800;letter-spacing:-.012em;line-height:.98}
+  h4,h5{font-family:'Sofia Sans',system-ui,sans-serif;letter-spacing:0}
+  .page h1{line-height:.9;letter-spacing:-.02em;max-width:14ch}
+  .page:not(#page-home) h1{font-size:clamp(3rem,6.6vw,5.4rem)!important;max-width:18ch}
+  .page>section.wrap>h2,.c-check h2{font-size:var(--h2);max-width:24ch}
+  .btn,.nav-links a,.fg label,.text-link,#rc-chat-toggle,.foot-grid h5,.logos-cap,.logo-item .lw,.pill,.badge{font-family:'Sofia Sans',system-ui,sans-serif}
+  .btn{font-weight:700;font-size:1.06rem;padding:13px 22px}.btn-sm{padding:10px 17px;font-size:1rem}
+  .btn-ghost{border-color:var(--ink)}
+  header{background:#fff;backdrop-filter:none;border-bottom:1px solid var(--line)}
+  .nav{height:72px}
+  .logo .tile{border-radius:4px;box-shadow:none;background:var(--ink);font-size:1.2rem;font-weight:800;width:40px;height:40px}
+  .logo .word,.logo .word b{font-size:1.75rem;font-weight:800;letter-spacing:-.01em}
+  .nav-links a{font-size:1.04rem;font-weight:500;color:var(--ink);border-radius:0;height:72px;display:flex;align-items:center;padding:0 12px}
+  .nav-links a:hover{background:none;color:var(--accent)}
+  .nav-links a.active{background:none;box-shadow:inset 0 -5px 0 var(--accent)}
+  .page>section.c-hero{display:grid;grid-template-columns:1.5fr 1fr;gap:40px 64px;align-items:end;padding-top:64px!important;padding-bottom:44px!important}
+  .c-hero h1{margin:0!important}.c-hero .lead{font-size:1.22rem;margin:0 0 24px}
+  .hero-btns{justify-content:flex-start;align-items:center;gap:14px 22px}
+  .c-strip{display:grid;grid-template-columns:repeat(8,1fr)}
+  .c-strip button{border:0;height:190px;padding:14px 16px;text-align:left;display:flex;align-items:flex-end;font:800 1.7rem/1 'Sofia Sans Condensed',sans-serif;cursor:pointer;position:relative}
+  .c-strip button:focus-visible{outline-offset:-6px;z-index:1}
+  .c-strip button::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:transparent}
+  .c-strip button[aria-pressed=true]::after{background:var(--focus)}
+  .c-say{display:grid;grid-template-columns:1fr 1.5fr;gap:12px 48px;padding-top:36px;align-items:baseline}
+  .c-say p{margin:0;font-size:1.3rem;line-height:1.4}.c-say .c-now{font-weight:700}
+  .c-ways{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}
+  .c-ways a{display:flex;flex-direction:column;align-items:flex-start;padding:4px 34px 8px;border-left:1px solid var(--line-2)}
+  .c-ways a:first-child{padding-left:0;border:0}.c-ways a:last-child{padding-right:0}
+  .c-ways h3{font-size:2.15rem;margin:0 0 14px}.c-ways a:hover h3{color:var(--accent)}
+  .c-ways p{margin:0 0 22px}.c-ways .text-link{margin-top:auto}
+  .c-bars{margin:34px 0 34px;display:grid;gap:34px}
+  .c-bars b{display:block;font:800 1.7rem/1 'Sofia Sans Condensed',sans-serif;margin-bottom:10px}
+  .c-bar{display:block;height:58px;border-radius:2px}.c-full{background:var(--ink)}
+  .c-part{width:60%;background:repeating-linear-gradient(115deg,#a9c6f5 0 7px,#d5e3fa 7px 14px)}.c-part i{display:block;height:100%;width:66.667%;background:var(--accent);border-radius:2px 0 0 2px}
+  .c-bars p{margin:12px 0 0;max-width:68ch;color:var(--muted)}
+  .c-check{background:var(--ink);color:#fff;margin-top:var(--gap)}
+  .c-check section{display:grid;grid-template-columns:1fr 1fr;gap:28px 72px;padding-top:72px;padding-bottom:72px;align-items:start}
+  .c-check h2{margin:0}.c-check .btn-primary{background:#8ab8f5;color:var(--ink)}.c-check .btn-primary:hover{background:#c3ddfc}
+  .c-check p{margin-bottom:22px}
+  .c-terms{margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+  .c-terms div{border-top:1px solid var(--line-2);padding:22px 0 30px}
+  .c-terms dt{font:800 1.8rem/1.05 'Sofia Sans Condensed',sans-serif}.c-terms dd{margin:8px 0 0;color:var(--muted)}
+  .band{background:var(--accent);border-radius:4px;text-align:left;box-shadow:none;padding:52px 48px}
+  .page .band h2{color:#fff;font-size:var(--h2);max-width:24ch}
+  .band p,.band .muted{color:#fff;margin:0 0 24px;font-size:1.15rem}
+  .band .btn-primary{box-shadow:none;background:#fff;color:var(--ink)}.band .btn-primary:hover{background:#d5e3fa}
+  /* inner pages */
+  .card{border:0;border-radius:0;padding:0;background:none}
+  .card h3{font-size:1.9rem}
+  .card[data-soft],.score-grid .card{background:var(--surface-2);padding:28px 30px;border-radius:4px}
+  .g2{gap:0 64px}
+  .feature-row,.feature-row:last-child{grid-template-columns:1fr;border:0;border-top:1px solid var(--line-2);padding:20px 0 30px}
+  .feature-row .ic,#page-about .card .ic{display:none}
+  .feature-row h4{font:800 1.8rem/1.05 'Sofia Sans Condensed',sans-serif;margin-bottom:8px}
+  #page-offshore .g2:has(>.card){gap:38px 64px}
+  #page-offshore .card .chk{display:none}#page-offshore .card li{padding:3px 0;color:var(--muted)}
+  #page-about .g2{gap:40px 64px}
+  footer{background:var(--ink);color:#fff;border:0}
+  footer .muted,.foot-grid a,.foot-bottom{color:#bccbea}.foot-grid h5{color:#fff}.foot-grid a:hover{color:#fff}
+  footer .logo .word{color:#fff}footer .logo .tile{background:#8ab8f5;color:var(--ink)}
+  .foot-bottom{border-color:#30416f}
+  @media(max-width:900px){
+    :root{--gap:72px}
+    .nav-links a{height:auto;padding:13px 12px}.nav-links a.active{box-shadow:inset 5px 0 0 var(--accent)}
+    .page>section.c-hero{grid-template-columns:1fr;gap:22px;padding-top:40px!important;padding-bottom:34px!important}
+    .c-strip{grid-template-columns:repeat(4,1fr)}.c-strip button{height:84px;padding:10px 12px;font-size:1.4rem}
+    .c-strip button::after{bottom:0;height:6px}
+    .c-say,.c-check section,.c-terms{grid-template-columns:1fr}
+    .c-ways{grid-template-columns:1fr}.c-ways a,.c-ways a:first-child,.c-ways a:last-child{padding:24px 0;border:0;border-top:1px solid var(--line-2)}
+    .band{padding:36px 26px}
+  }
+</style>
 </head>
 <body>
 
@@ -331,15 +467,15 @@
       <span class="word"><b>Resolve</b><span class="grad-text">Cloud</span></span>
     </div>
     <nav class="nav-links" id="navlinks">
-      <a data-go="home">Home</a>
-      <a data-go="managed">Managed IT</a>
-      <a data-go="offshore">Offshore Talent</a>
-      <a data-go="comanaged">Co-Managed IT</a>
-      <a data-go="security">Email Security</a>
-      <a data-go="about">About</a>
+      <a href="#home" data-go="home">Home</a>
+      <a href="#managed" data-go="managed">Managed IT</a>
+      <a href="#offshore" data-go="offshore">Offshore Talent</a>
+      <a href="#comanaged" data-go="comanaged">Co-Managed IT</a>
+      <a href="#security" data-go="security">Email Security</a>
+      <a href="#about" data-go="about">About</a>
     </nav>
     <div class="nav-right">
-      <button class="btn btn-primary btn-sm" data-go="book">Book with Team</button>
+      <button class="btn btn-primary btn-sm" data-go="book">Book a call</button>
       <button class="burger" id="burger" aria-label="Menu">☰</button>
     </div>
   </div>
@@ -349,264 +485,183 @@
 
 <!-- ============ HOME ============ -->
 <div class="page" id="page-home">
-  <section class="hero wrap">
-    <div class="halo"></div>
-    <span class="tile-xl">RC</span>
-    <h1>Enterprise-Grade IT,<br><span class="grad-text">delivered worldwide.</span></h1>
-    <p class="sub">Enterprise-Grade IT talent without enterprise hiring costs, backed by 15+ years of combined experience.</p>
-    <div class="hero-btns">
-      <button class="btn btn-primary" data-go="book">Book with Team</button>
-      <button class="btn btn-ghost" data-go="security">Get your free email security report</button>
-    </div>
-    <div class="trust">
-      <span>__STAR__ 15+ years combined experience</span>
-      <span>__GLOBE__ Global delivery, 24×7</span>
-      <span>__CALC__ 40–60% lower than hiring</span>
+
+  <section class="wrap c-hero">
+    <h1><span class="nb">Enterprise-Grade</span> IT, delivered worldwide.</h1>
+    <div>
+      <p class="lead">A complete IT department for businesses that don't want to build one. It costs <span class="nb">40–60%</span> less than hiring, and there's always somebody on shift.</p>
+      <div class="hero-btns"><button class="btn btn-primary" data-go="book">Book a call</button><a class="text-link" href="#security" data-go="security">Get a free email security report</a></div>
     </div>
   </section>
+  <div class="c-day" id="cDay">
+    <div class="c-strip" role="group" aria-label="Pick a time of day"><button type="button" data-hour="0" data-say="Updates go on while everyone's asleep." style="background:#0b1b44;color:#fff" aria-pressed="false">00:00</button><button type="button" data-hour="3" data-say="Backups finish, and we check them." style="background:#12296a;color:#fff" aria-pressed="false">03:00</button><button type="button" data-hour="6" data-say="Someone's in early and locked out. We reset the sign-in." style="background:#2b5ac0;color:#fff" aria-pressed="false">06:00</button><button type="button" data-hour="9" data-say="Everybody logs on at once. This is our busy bit." style="background:#8ab8f5;color:#0b1b44" aria-pressed="false">09:00</button><button type="button" data-hour="12" data-say="A dodgy invoice email gets reported. We pull it from every inbox." style="background:#c3ddfc;color:#0b1b44" aria-pressed="false">12:00</button><button type="button" data-hour="15" data-say="A new starter's laptop goes out, set up and ready to use." style="background:#9cc4f8;color:#0b1b44" aria-pressed="false">15:00</button><button type="button" data-hour="18" data-say="The office empties, so the planned work starts." style="background:#2b5ac0;color:#fff" aria-pressed="false">18:00</button><button type="button" data-hour="21" data-say="An alert comes in. Somebody looks at it now, not tomorrow." style="background:#152f77;color:#fff" aria-pressed="false">21:00</button></div>
+    <div class="wrap c-say"><p class="c-now" id="cNow">Whatever time it is where you are, we're on.</p><p id="cSay" aria-live="polite">Pick a time to see the sort of thing we'd be doing.</p></div>
+  </div>
 
-
-  <!-- who we are -->
-  <section class="wrap section-sm">
-    <div class="sec-head center">
-      <span class="eyebrow">Who we are</span>
-      <h2 style="margin-top:18px">A technology partner built on experience</h2>
-      <p class="lead">ResolveCloud brings together over 15 years of combined experience in IT and technology talent. We give businesses anywhere in the world a complete IT capability, strategy, architecture, security and day-to-day operations, delivered by a skilled global team around the clock, at 40–60% less than the cost of hiring internally. We own the risk: patching, monitoring, cyber security and compliance, handled so you don't have to think about it.</p>
-    </div>
-  </section>
-
-  <!-- services -->
   <section class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">What we do</span>
-      <h2 style="margin-top:18px">Three ways to work with us</h2>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <div class="ic">__SVC1__</div>
-        <h3>Managed IT &amp; Helpdesk Services</h3>
-        <p class="muted">Your fully outsourced IT department: a responsive service desk your people can actually reach, plus Microsoft 365, Azure, security and backup, run end to end, so nobody loses hours waiting on IT.</p>
-        <a class="card-link" data-go="managed">Explore Managed IT &amp; Helpdesk __ARR__</a>
-      </div>
-      <div class="card">
-        <div class="ic">__SVC2__</div>
-        <h3>Offshore IT Talent</h3>
-        <p class="muted">Dedicated engineers and analysts on a simple monthly fee, who feel like part of your team.</p>
-        <a class="card-link" data-go="offshore">Explore Offshore Talent __ARR__</a>
-      </div>
-      <div class="card">
-        <div class="ic">__SVC3__</div>
-        <h3>Co-Managed IT</h3>
-        <p class="muted">We wrap around your existing IT team, overnight cover, overflow and project muscle.</p>
-        <a class="card-link" data-go="comanaged">Explore Co-Managed IT __ARR__</a>
-      </div>
+    <h2>Three ways to work with us</h2>
+    <div class="c-ways">
+      <a href="#managed" data-go="managed"><h3>Managed IT and helpdesk</h3><p>For businesses with no IT team. Your staff get a helpdesk they can reach, and we run Microsoft 365, Azure, security and backup.</p><span class="text-link">See what's covered</span></a>
+      <a href="#comanaged" data-go="comanaged"><h3>Co-managed IT</h3><p>For IT teams that are stretched. We cover nights, take the overflow and move the stalled projects along.</p><span class="text-link">See how it works</span></a>
+      <a href="#offshore" data-go="offshore"><h3>Offshore IT talent</h3><p>For when you need a particular person. We find and manage your engineer or analyst, and you pay a monthly fee.</p><span class="text-link">See the roles</span></a>
     </div>
   </section>
 
-  <!-- why -->
+  <section class="wrap c-cost">
+    <h2>What it costs, next to hiring</h2>
+    <div class="c-bars">
+      <div><b>Hiring in-house</b><span class="c-bar c-full"></span><p>Salary, National Insurance, pension, recruitment fees, equipment, training and licences. For one person, who'll need holidays covering.</p></div>
+      <div><b>ResolveCloud</b><span class="c-bar c-part"><i></i></span><p>One monthly fee, <span class="nb">40–60%</span> lower. It gets you a team, from first-line support to senior engineers, with cover included.</p></div>
+    </div>
+    <button class="btn btn-primary" data-go="book">Get a quote for your team</button>
+  </section>
+
+  <div class="c-check"><section class="wrap">
+    <h2>Could someone send emails pretending to be you?</h2>
+    <div><p>Type in your domain and find out. The report is free and in plain English. We only read public DNS records, so there's no login and nothing is stored.</p>
+    <form class="quick-check" data-quick-check>
+        <label for="quickDomain">Your company's web address</label>
+        <div><input id="quickDomain" type="text" placeholder="yourcompany.com" autocomplete="off" required><button class="btn btn-primary" type="submit">Check my domain</button></div>
+      </form></div>
+  </section></div>
+
   <section class="wrap">
-    <div class="grid g2" style="align-items:center">
-      <div>
-        <span class="eyebrow">Why ResolveCloud</span>
-        <h2 style="margin:18px 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem)">Big-IT capability, without the overhead</h2>
-        <p class="muted">Whatever your size, a handful of people or hundreds, we give you the kind of IT function usually reserved for the largest companies, without the headcount, the key-person risk or the cost.</p>
-      </div>
-      <ul class="feat">
-        <li><span class="chk">__CHK__</span><span><b>Clear contracts, global standards, transparent billing</b>, world-class delivery behind the scenes.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>Named engineers and analysts</b> who feel like part of your team, not a faceless queue.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>A standardised Microsoft 365, Azure, security and backup stack</b> for every client.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>Predictable per-user pricing</b> that beats hiring in-house.</span></li>
-      </ul>
-    </div>
+    <h2>What you get, whichever you choose</h2>
+    <dl class="c-terms">
+      <div><dt>People with names</dt><dd>Engineers and analysts who get to know your business.</dd></div>
+      <div><dt>A set price</dt><dd>You pay per user, on a contract you can read.</dd></div>
+      <div><dt>Security from the start</dt><dd>Email protection and tested backups are included. We set you up ready for Cyber Essentials and in line with ISO.</dd></div>
+      <div><dt>Experience</dt><dd>15+ years of it between us, across IT and technology hiring.</dd></div>
+    </dl>
   </section>
 
-  <!-- WHY IT COSTS LESS -->
-  <section class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow">The cost question</span>
-      <h2 style="margin-top:18px">A full IT team, for less than building one</h2>
-      <p class="lead">Hiring in-house looks simple until you add it all up. One salary only ever buys one person, and around it sits a stack of costs that never appear on the job advert. ResolveCloud folds the whole lot into a single, predictable monthly fee, which is why most businesses spend less with us than they would building the same capability themselves.</p>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <div class="ic">__SVC2__</div>
-        <h3>One fee, a whole team</h3>
-        <p class="muted">A salary buys a single hire. Our monthly fee gives you a team, from first-line support to senior engineers, for less than the cost of one experienced person on your own payroll.</p>
-      </div>
-      <div class="card">
-        <div class="ic">__CALC__</div>
-        <h3>No hidden on-costs</h3>
-        <p class="muted">Employer's National Insurance, pension, recruitment fees, equipment, training and software licences all stack on top of a salary. With us they're already inside one number, with nothing to budget for separately.</p>
-      </div>
-      <div class="card">
-        <div class="ic">__SHIELD__</div>
-        <h3>No cover gaps, no key-person risk</h3>
-        <p class="muted">When your one hire is on holiday, off sick or hands in their notice, you're exposed, and often paying twice to plug the gap. Cover, continuity and a senior escalation path are built into the service.</p>
-      </div>
-    </div>
-    <p class="lead center" style="margin:34px auto 0">The result is straightforward: a stronger IT function than most businesses could hire for the money, without the overhead, the admin or the risk of doing it yourself.</p>
-    <div class="center" style="margin-top:26px">
-      <button class="btn btn-primary" data-go="book">Get a tailored quote</button>
-    </div>
-  </section>
+  <section class="wrap"><div class="band">
+    <h2>Tell us what's not working</h2>
+    <p class="muted">A short call is enough for us to say whether we can help, and roughly what it would cost.</p>
+    <button class="btn btn-primary" data-go="book">Book a call</button>
+  </div></section>
 
-  <!-- security -->
-  <section class="wrap">
-    <div class="grid g2" style="align-items:center">
-      <div>
-        <span class="eyebrow">Security &amp; compliance</span>
-        <h2 style="margin:18px 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem)">Security-first, not security-optional</h2>
-        <p class="muted">Most business breaches start with email and unpatched systems. We close those gaps as part of the service, not as an upsell.</p>
-        <ul class="feat" style="margin-top:18px">
-          <li><span class="chk">__CHK__</span><span><b>Cyber Essentials / ISO-aligned readiness</b> baked into how we configure and run your environment.</span></li>
-          <li><span class="chk">__CHK__</span><span><b>Email security</b>, DMARC/SPF, anti-impersonation and phishing protection.</span></li>
-          <li><span class="chk">__CHK__</span><span><b>Backup and disaster recovery as standard</b>, tested, not assumed.</span></li>
-        </ul>
-      </div>
-      <div class="card" style="background:var(--aurora-soft)">
-        <span class="free-badge" style="margin-bottom:16px">__CHK__ 100% free report</span>
-        <h3>Free email impersonation check</h3>
-        <p class="muted">See in plain English whether criminals could send scam emails in your business's name. We read public DNS only, no logins, nothing stored, and give you a free report you can act on.</p>
-        <button class="btn btn-primary btn-sm" data-go="security">Check my domain free</button>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- final cta -->
-  <section class="wrap">
-    <div class="band">
-      <div class="halo" style="position:absolute;inset:0;background:radial-gradient(circle at 50% 0,rgba(236,72,153,.18),transparent 60%)"></div>
-      <h2 style="position:relative">Ready to hand off your IT?</h2>
-      <p class="muted" style="position:relative">Tell us about your business and we'll show you what a world-class, globally delivered IT function looks like for your team.</p>
-      <button class="btn btn-primary" style="position:relative" data-go="book">Book with Team</button>
-    </div>
-  </section>
 </div>
 
 <!-- ============ MANAGED IT ============ -->
 <div class="page" id="page-managed">
   <section class="wrap" style="padding-top:64px;padding-bottom:30px">
-    <span class="eyebrow">Managed IT &amp; Helpdesk Services</span>
     <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Your outsourced IT department</h1>
-    <p class="lead">ResolveCloud becomes your complete IT function, whatever your size. We run the helpdesk your people call, email or raise a ticket with, the cloud and collaboration platforms they work in, the devices in their hands and the security and backups that keep you safe, all under one predictable per-user fee, backed by 15+ years of experience and delivered 24×7.</p>
+    <p class="lead">We run the helpdesk your people call, the Microsoft 365 they work in, the laptops they carry and the backups behind it all. You pay one fee per user. There's someone on 24×7, and 15+ years of combined experience behind them.</p>
   </section>
   <section class="wrap" style="padding-top:20px">
     <div class="grid g2">
       <div class="card">
-        <div class="feature-row"><div class="ic">__M1__</div><div><h4>Helpdesk</h4><p>Reach us your way, phone, email or self-service ticket portal, all in one place. Friendly first-line and technical support that resolves the day-to-day issues fast, so you stop being the person everyone asks.</p></div></div>
-        <div class="feature-row"><div class="ic">__M2__</div><div><h4>Microsoft 365</h4><p>Email, Teams, SharePoint and licensing managed properly, secured, tidy and backed up, so collaboration just works.</p></div></div>
-        <div class="feature-row"><div class="ic">__M3__</div><div><h4>Cloud</h4><p>Azure, AWS or Google Cloud, plus Microsoft 365 and Google Workspace, we design, run and cost-optimise whatever you're on so it stays fast and secure without surprise bills.</p></div></div>
-        <div class="feature-row"><div class="ic">__M4__</div><div><h4>Endpoint management</h4><p>Every laptop and desktop enrolled, encrypted, patched and policy-controlled. New starters ready on day one, leavers locked out instantly.</p></div></div>
+        <div class="feature-row"><div class="ic">__M1__</div><div><h4>Helpdesk</h4><p>Your staff can phone, email or raise a ticket. We sort out the everyday problems, so you stop being the person everyone asks.</p></div></div>
+        <div class="feature-row"><div class="ic">__M2__</div><div><h4>Microsoft 365</h4><p>We look after email, Teams, SharePoint and licences, and keep all of it secured, tidy and backed up.</p></div></div>
+        <div class="feature-row"><div class="ic">__M3__</div><div><h4>Cloud</h4><p>Azure, AWS or Google Cloud. We design it, run it and keep an eye on what it costs, so the bill doesn't surprise you.</p></div></div>
+        <div class="feature-row"><div class="ic">__M4__</div><div><h4>Endpoint management</h4><p>Every laptop and desktop is enrolled, encrypted and kept up to date. New starters can work on day one. Leavers lose access straight away.</p></div></div>
       </div>
       <div class="card">
-        <div class="feature-row"><div class="ic">__M5__</div><div><h4>Backup &amp; DR</h4><p>Automated, tested backups of your data and Microsoft 365, so a mistake, outage or attack is a recovery, not a crisis.</p></div></div>
-        <div class="feature-row"><div class="ic">__M6__</div><div><h4>Cyber security</h4><p>EDR, email protection, MFA and security-standard hardening as standard. We reduce the risk; you get on with business.</p></div></div>
-        <div class="feature-row"><div class="ic">__M7__</div><div><h4>Monitoring</h4><p>We watch your systems around the clock and fix many issues before you'd ever notice. We patch, we monitor, you stop worrying about it.</p></div></div>
-        <div class="feature-row"><div class="ic">__SHIELD__</div><div><h4>One accountable partner</h4><p>One contract, one number to call, one team that owns the outcome across everything above.</p></div></div>
+        <div class="feature-row"><div class="ic">__M5__</div><div><h4>Backup &amp; DR</h4><p>Automatic backups of your data and Microsoft 365, which we test, so you can get back to work after a mistake, an outage or an attack.</p></div></div>
+        <div class="feature-row"><div class="ic">__M6__</div><div><h4>Cyber security</h4><p>Endpoint detection, email protection, multi-factor sign-in and hardened settings are included from the start.</p></div></div>
+        <div class="feature-row"><div class="ic">__M7__</div><div><h4>Monitoring</h4><p>We watch your systems around the clock and fix many problems before you'd notice them.</p></div></div>
+        <div class="feature-row"><div class="ic">__SHIELD__</div><div><h4>One contract</h4><p>One number to call and one team responsible for everything on this page.</p></div></div>
       </div>
     </div>
   </section>
   <section class="wrap">
-    <div class="sec-head"><span class="eyebrow">How we work</span><h2 style="margin-top:18px">We work with the tech you already have</h2>
-    <p class="muted">We don't rip out and replace your IT for the sake of it. We work around the technologies you already have, then make clear recommendations towards a gold standard, the battle-tested tooling below, where it makes you more reliable, secure and cost-effective.</p></div>
+    <div class="sec-head"><h2 style="margin-top:18px">We work with the tech you already have</h2>
+    <p class="muted">We won't replace things for the sake of it. We start with what you've got, then tell you plainly where one of the tools below would be worth the money.</p></div>
     <div class="grid g2">
       <ul class="feat">
-        <li><span class="chk">__CHK__</span><span><b>RMM</b>, remote monitoring &amp; management for patching and proactive fixes.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>EDR</b>, endpoint detection &amp; response on every device.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>Remote monitoring (RMM)</b> for updates and early fixes.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>Endpoint detection (EDR)</b> on every device.</span></li>
       </ul>
       <ul class="feat">
-        <li><span class="chk">__CHK__</span><span><b>Email security</b>, DMARC/SPF/DKIM, anti-phishing and impersonation protection.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>Backup</b>, data and Microsoft 365 backup with tested recovery.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>Email security</b> covering DMARC, SPF, DKIM, phishing and impersonation.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>Backup</b> of your data and Microsoft 365, with recovery tested.</span></li>
       </ul>
     </div>
   </section>
   <section class="wrap"><div class="band">
     <h2>See what Managed IT &amp; Helpdesk would cost for your team</h2>
-    <p class="muted">Tell us your headcount and current setup, we'll be straight with you about the right approach and price.</p>
-    <button class="btn btn-primary" data-go="book">Book with Team</button>
+    <p class="muted">Tell us your headcount and what you're running now. We'll be straight with you about the approach and the price.</p>
+    <button class="btn btn-primary" data-go="book">Book a call</button>
   </div></section>
 </div>
 
 <!-- ============ OFFSHORE TALENT ============ -->
 <div class="page" id="page-offshore">
   <section class="wrap" style="padding-top:64px;padding-bottom:30px">
-    <span class="eyebrow">Offshore IT Talent</span>
-    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Dedicated talent, expertly managed</h1>
-    <p class="lead">This isn't a vague pool of "resources". You get named, dedicated engineers and analysts on a simple monthly fee, interviewed by you, embedded in your tools and processes, and managed under a clear contract with a senior escalation path. They feel like part of your team because, in every way that matters, they are, at a fraction of local hiring cost.</p>
+    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Your own engineers, working offshore</h1>
+    <p class="lead">You interview them, you know their names, and they work in your tools every day. We find and manage them, and there's a senior person to call when something is serious. You pay a monthly fee that's a fraction of a local salary.</p>
   </section>
   <section class="wrap" style="padding-top:20px">
-    <div class="sec-head"><span class="eyebrow">Roles we provide</span><h2 style="margin-top:18px">Pick the people you need</h2></div>
+    <div class="sec-head"><h2 style="margin-top:18px">Pick the people you need</h2></div>
     <div class="grid g2">
       <div class="card"><h3>Dedicated IT Engineers</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Own day-to-day support, fixes and changes across your environment.</span></li>
         <li><span class="chk">__CHK__</span><span>Onboard new starters, manage devices and keep systems patched.</span></li></ul></div>
       <div class="card"><h3>Service Desk Analysts</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>First point of contact for your staff's tickets and calls.</span></li>
-        <li><span class="chk">__CHK__</span><span>Triage, resolve and escalate cleanly, keeping SLAs on track.</span></li></ul></div>
+        <li><span class="chk">__CHK__</span><span>Sort, fix or pass on each ticket, and keep SLAs on track.</span></li></ul></div>
       <div class="card"><h3>Azure Engineers</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Build, secure and maintain your cloud infrastructure.</span></li>
         <li><span class="chk">__CHK__</span><span>Optimise cost and performance, and run migrations.</span></li></ul></div>
       <div class="card"><h3>Microsoft 365 Administrators</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Manage Exchange, Teams, SharePoint, licensing and policies.</span></li>
-        <li><span class="chk">__CHK__</span><span>Harden tenants and keep collaboration secure and tidy.</span></li></ul></div>
+        <li><span class="chk">__CHK__</span><span>Tighten tenant security and keep files and Teams in order.</span></li></ul></div>
       <div class="card"><h3>SOC Analysts</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Monitor alerts, investigate threats and respond to incidents.</span></li>
-        <li><span class="chk">__CHK__</span><span>Tune detections and keep your security posture sharp.</span></li></ul></div>
+        <li><span class="chk">__CHK__</span><span>Tune detections so real threats don't get lost in noise.</span></li></ul></div>
       <div class="card"><h3>Power Platform Developers</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Build Power Apps, flows and dashboards to cut manual work.</span></li>
         <li><span class="chk">__CHK__</span><span>Turn spreadsheets and email chains into proper tools.</span></li></ul></div>
       <div class="card"><h3>Automation Engineers</h3><ul class="feat" style="margin-top:6px">
         <li><span class="chk">__CHK__</span><span>Automate repetitive IT and business tasks end to end.</span></li>
-        <li><span class="chk">__CHK__</span><span>Scripting, integrations and pipelines that save real hours.</span></li></ul></div>
-      <div class="card" style="background:var(--aurora-soft)"><h3>Not sure which?</h3><p class="muted">Tell us the problem and the headcount you're considering, we'll recommend the right mix of roles.</p><button class="btn btn-primary btn-sm" data-go="book">Talk it through</button></div>
+        <li><span class="chk">__CHK__</span><span>Write the scripts and integrations that save people hours.</span></li></ul></div>
+      <div class="card" data-soft><h3>Not sure which?</h3><p class="muted">Tell us the problem and how many people you had in mind. We'll suggest the right mix.</p><button class="btn btn-primary btn-sm" data-go="book">Talk it through</button></div>
     </div>
   </section>
   <section class="wrap">
     <div class="grid g2" style="align-items:center">
-      <div><span class="eyebrow">How we protect quality</span>
-        <h2 style="margin:18px 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem)">Offshore, without the offshore risks</h2>
-        <p class="muted">The reason "offshore" sometimes goes wrong is poor management and continuity. We build the safeguards in from day one.</p></div>
+      <div>
+        <h2 style="margin:18px 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem)">Why offshore goes wrong, and what we do about it</h2>
+        <p class="muted">It's usually poor management, or one person leaving with everything in their head. So we plan for both from the first day.</p></div>
       <ul class="feat">
         <li><span class="chk">__CHK__</span><span><b>Working-hours overlap</b> with your day, plus 24×7 cover where you need it.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>A senior escalation path</b>, an experienced lead you can call when something's serious.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>Continuity if someone leaves</b>, documented work and a ready backup, so you're never stranded.</span></li>
-        <li><span class="chk">__CHK__</span><span><b>Clear contracts and accountability</b>, you deal with ResolveCloud, end to end.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>A senior lead</b> you can call when something's serious.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>Cover if someone leaves</b>, with documented work and a backup person ready.</span></li>
+        <li><span class="chk">__CHK__</span><span><b>One contract</b>, with ResolveCloud, from start to finish.</span></li>
       </ul>
     </div>
   </section>
   <section class="wrap"><div class="band">
     <h2>Tell us the role you need and your headcount</h2>
     <p class="muted">We'll shortlist dedicated people and set up the escalation and continuity around them.</p>
-    <button class="btn btn-primary" data-go="book">Book with Team</button>
+    <button class="btn btn-primary" data-go="book">Book a call</button>
   </div></section>
 </div>
 
 <!-- ============ CO-MANAGED ============ -->
 <div class="page" id="page-comanaged">
   <section class="wrap" style="padding-top:64px;padding-bottom:30px">
-    <span class="eyebrow">Co-Managed IT</span>
-    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">We wrap around your IT team</h1>
-    <p class="lead">If you already have internal IT people, you don't need replacing, you need backup. ResolveCloud sits alongside your existing team, taking the overnight cover, the overflow tickets and the big projects off their plate. They stay in control; we give them depth, cover and a team to lean on.</p>
+    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Backup for the IT team you already have</h1>
+    <p class="lead">Your IT people don't need replacing. They need a night off, and somebody to take the overflow and the big projects. They stay in charge and we work alongside them.</p>
   </section>
   <section class="wrap" style="padding-top:20px">
     <div class="grid g2">
       <div class="card">
         <div class="feature-row"><div class="ic">__M7__</div><div><h4>Overnight support</h4><p>24×7 cover so your internal team isn't on call at 2am, and your business has eyes on systems while everyone sleeps.</p></div></div>
-        <div class="feature-row"><div class="ic">__M1__</div><div><h4>Overflow support</h4><p>When the ticket queue spikes, we absorb the overflow so your people aren't drowning and SLAs hold.</p></div></div>
+        <div class="feature-row"><div class="ic">__M1__</div><div><h4>Overflow support</h4><p>When the queue gets long, we take the extra tickets.</p></div></div>
         <div class="feature-row"><div class="ic">__M3__</div><div><h4>Project delivery</h4><p>Migrations, rollouts and upgrades delivered by us, so your internal team can keep the lights on.</p></div></div>
       </div>
       <div class="card">
-        <div class="feature-row"><div class="ic">__M6__</div><div><h4>Escalation engineers</h4><p>Senior Azure, M365 and infrastructure specialists on tap when your team hits something gnarly.</p></div></div>
-        <div class="feature-row"><div class="ic">__SHIELD__</div><div><h4>Security operations</h4><p>SOC monitoring and incident response bolted onto your existing setup, without you building a security team.</p></div></div>
-        <div class="feature-row"><div class="ic">__M2__</div><div><h4>Shared tooling</h4><p>We plug into your stack and ways of working, co-managed, not parallel.</p></div></div>
+        <div class="feature-row"><div class="ic">__M6__</div><div><h4>Escalation engineers</h4><p>Senior Azure, Microsoft 365 and infrastructure people to call when your team hits something nasty.</p></div></div>
+        <div class="feature-row"><div class="ic">__SHIELD__</div><div><h4>Security operations</h4><p>Security monitoring and incident response added to your existing setup, without hiring a security team.</p></div></div>
+        <div class="feature-row"><div class="ic">__M2__</div><div><h4>Shared tooling</h4><p>We work in your ticketing system and your tools, not a separate set of our own.</p></div></div>
       </div>
     </div>
   </section>
   <section class="wrap">
-    <div class="card" style="background:var(--aurora-soft)">
-      <span class="eyebrow">Who this is for</span>
-      <h3 style="margin:16px 0 12px;font-size:1.5rem">Co-Managed IT fits you if…</h3>
+    <div class="card" data-soft>
+      <h3 style="margin:16px 0 12px;font-size:1.5rem">This is probably you if</h3>
       <ul class="feat">
         <li><span class="chk">__CHK__</span><span>Your internal IT is overwhelmed with day-to-day tickets and can't get ahead.</span></li>
         <li><span class="chk">__CHK__</span><span>You have no proper 24×7 cover, and key-person risk if your IT lead is off.</span></li>
@@ -617,8 +672,8 @@
   </section>
   <section class="wrap"><div class="band">
     <h2>Show us your current IT setup and backlog</h2>
-    <p class="muted">We'll map where we can take pressure off your team fastest, overnight, overflow or projects.</p>
-    <button class="btn btn-primary" data-go="book">Book with Team</button>
+    <p class="muted">We'll work out where we can help first: nights, overflow or projects.</p>
+    <button class="btn btn-primary" data-go="book">Book a call</button>
   </div></section>
 </div>
 
@@ -626,9 +681,9 @@
 <div class="page" id="page-security">
   <section class="wrap" style="padding-top:64px;padding-bottom:20px">
     <div class="center" style="max-width:760px;margin:0 auto">
-      <span class="free-badge" style="margin-bottom:18px">__CHK__ Free report · no signup</span>
+      <span class="free-badge" style="margin-bottom:18px">__CHK__ Free, no signup</span>
       <h1 style="margin:8px 0 14px;font-size:clamp(2.1rem,4.6vw,3.2rem)">Could criminals send scam emails <span class="grad-text">in your name?</span></h1>
-      <p class="lead" style="margin:0 auto 14px">Most attacks on businesses start with email. If your domain's DMARC, SPF and DKIM records aren't set up properly, scammers can impersonate your company to your own customers and staff, fake invoices, fake requests, real losses. Enter your domain for a free, plain-English report. We read public DNS only: no logins, nothing stored, nothing to pay.</p>
+      <p class="lead" style="margin:0 auto 14px">Most attacks on businesses start with email. If your domain's DMARC, SPF and DKIM records aren't set up properly, scammers can send fake invoices to your customers and staff as if they came from you. Enter your domain for a free, plain-English report. We read public DNS only: no logins, nothing stored, nothing to pay.</p>
     </div>
   </section>
   <section class="wrap" id="scan-input-section" style="padding-top:10px">
@@ -657,34 +712,33 @@
 <!-- ============ ABOUT ============ -->
 <div class="page" id="page-about">
   <section class="wrap" style="padding-top:64px;padding-bottom:20px">
-    <span class="eyebrow">About ResolveCloud</span>
-    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Experience you can build a business on</h1>
-    <p class="lead">We started ResolveCloud because too many businesses are stuck between two bad options: an overstretched single IT hire, or a faceless provider that treats them like a number. We bring something different, real expertise and accountability, with the cost and scale of a global delivery team.</p>
+    <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Why we started ResolveCloud</h1>
+    <p class="lead">Too many businesses are stuck choosing between one overstretched IT person and a big provider that never remembers who they are. We thought there should be something in between.</p>
   </section>
   <section class="wrap" style="padding-top:10px">
     <div class="grid g2">
       <div class="card">
         <div class="ic">__M2__</div>
         <h3>Who we are</h3>
-        <p class="muted">ResolveCloud was founded by a team with over 15 years of combined experience across IT and technology talent. That mix is deliberate: we know how to find genuinely good engineers, and we know how to run technology that businesses depend on, for clients around the world.</p>
+        <p class="muted">A team with over 15 years of combined experience in IT and in technology hiring. We know how to find good engineers, and we know how to run the systems a business depends on.</p>
       </div>
       <div class="card">
         <div class="ic">__GLOBE__</div>
         <h3>How we deliver</h3>
-        <p class="muted">Experienced leadership owns your account, architecture, security governance and strategy. A skilled global delivery team handles the operational work, giving you genuine 24×7 coverage at a fraction of in-house cost. You always have a clear point of contact and a clear contract, the global delivery sits neatly behind it.</p>
+        <p class="muted">A senior person looks after your account, your security and the plan for your systems. A global team does the daily work, which is how we cover 24×7 at a fraction of in-house cost. You always know who to ring.</p>
       </div>
       <div class="card">
         <div class="ic">__SVC2__</div>
         <h3>Who we work with</h3>
-        <p class="muted">Recruitment agencies, professional services firms, charities, education providers, and businesses of every size and sector, anywhere in the world, that want dependable IT without building a department. If that sounds like you, we'll fit.</p>
+        <p class="muted">Recruitment agencies, professional services firms, charities, education providers and anyone else who wants dependable IT without building a department. We work with clients anywhere in the world.</p>
       </div>
-      <div class="card" style="background:var(--aurora-soft)">
+      <div class="card" data-soft>
         <div class="ic">__SHIELD__</div>
         <h3>What we value</h3>
         <ul class="feat" style="margin-top:6px">
-          <li><span class="chk">__CHK__</span><span><b>Reliability</b>, boring, dependable IT is the goal.</span></li>
-          <li><span class="chk">__CHK__</span><span><b>Transparency</b>, clear pricing, clear contracts, no jargon.</span></li>
-          <li><span class="chk">__CHK__</span><span><b>Security-first</b>, protection built in, never bolted on.</span></li>
+          <li><span class="chk">__CHK__</span><span><b>Reliability.</b> Good IT is boring IT.</span></li>
+          <li><span class="chk">__CHK__</span><span><b>Transparency.</b> Clear prices and contracts you can read.</span></li>
+          <li><span class="chk">__CHK__</span><span><b>Security first.</b> It's part of the setup, not an extra.</span></li>
         </ul>
       </div>
     </div>
@@ -692,7 +746,7 @@
   <section class="wrap"><div class="band">
     <h2>Let's talk about your IT</h2>
     <p class="muted">Tell us where you are now and where you want to be. We'll be honest about how we can help.</p>
-    <button class="btn btn-primary" data-go="book">Book with Team</button>
+    <button class="btn btn-primary" data-go="book">Book a call</button>
   </div></section>
 </div>
 
@@ -700,9 +754,8 @@
 <div class="page" id="page-book">
   <section class="wrap" style="padding-top:64px">
     <div class="center" style="max-width:680px;margin:0 auto 36px">
-      <span class="eyebrow">Book with Team</span>
       <h1 style="margin:20px 0 14px;font-size:clamp(2rem,4.4vw,3rem)">Tell us about your business</h1>
-      <p class="lead" style="margin:0 auto">Share a few details and we'll schedule a consultation to talk through your IT, your team and where ResolveCloud fits. No hard sell, just a straight conversation.</p>
+      <p class="lead" style="margin:0 auto">Fill this in and we'll arrange a call about your IT, your team and whether we're a good fit.</p>
     </div>
     <form class="form-card" id="bookForm">
       <div class="row2">
@@ -762,7 +815,7 @@
 <!-- platform logos · bottom trust band -->
 <section class="logos-band">
   <div class="wrap">
-    <p class="logos-cap">The platforms we run, secure and optimise every day</p>
+    <p class="logos-cap">Platforms we work with</p>
     <div class="marquee">
       <div class="marquee-track">
         <!-- set 1 -->
@@ -789,26 +842,26 @@
     <div class="foot-grid">
       <div>
         <div class="logo" data-go="home" style="margin-bottom:14px"><span class="tile">RC</span><span class="word"><b>Resolve</b><span class="grad-text">Cloud</span></span></div>
-        <p class="muted" style="max-width:380px">Enterprise-Grade IT, delivered worldwide. 15+ years of combined experience giving businesses of any size a complete IT function, without enterprise hiring costs.</p>
+        <p class="muted" style="max-width:380px">A complete IT department for businesses of any size, anywhere in the world.</p>
         <p class="muted" style="font-size:.9rem"><a href="mailto:info@resolve-cloud.com" class="grad-text" style="font-weight:600">info@resolve-cloud.com</a></p>
       </div>
       <div>
         <h5>Services</h5>
-        <a data-go="managed">Managed IT &amp; Helpdesk Services</a>
-        <a data-go="offshore">Offshore IT Talent</a>
-        <a data-go="comanaged">Co-Managed IT</a>
-        <a data-go="security">Free Email Security Check</a>
+        <a href="#managed" data-go="managed">Managed IT &amp; Helpdesk Services</a>
+        <a href="#offshore" data-go="offshore">Offshore IT Talent</a>
+        <a href="#comanaged" data-go="comanaged">Co-Managed IT</a>
+        <a href="#security" data-go="security">Free Email Security Check</a>
       </div>
       <div>
         <h5>Company</h5>
-        <a data-go="about">About ResolveCloud</a>
-        <a data-go="book">Book with Team</a>
-        <a data-go="home">Home</a>
+        <a href="#about" data-go="about">About ResolveCloud</a>
+        <a href="#book" data-go="book">Book a call</a>
+        <a href="#home" data-go="home">Home</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> ResolveCloud. Enterprise-Grade IT, delivered worldwide.</span>
-      <span>Reliability · Transparency · Security-first</span>
+      
     </div>
   </div>
 </footer>
@@ -821,7 +874,7 @@
   </button>
   <div id="rc-chat-panel" role="dialog" aria-label="ResolveCloud assistant" hidden>
     <div class="rc-chat-head">
-      <div class="rc-chat-id"><span class="rc-chat-dot"></span><div><b>ResolveCloud Assistant</b><small>Quick answers, any time</small></div></div>
+      <div class="rc-chat-id"><span class="rc-chat-dot"></span><div><b>ResolveCloud Assistant</b><small>Automated answers, any time</small></div></div>
       <button id="rc-chat-close" aria-label="Close chat">&#10005;</button>
     </div>
     <div id="rc-chat-log" class="rc-chat-log"></div>
@@ -1194,14 +1247,14 @@ function stopProgress(){if(progTimer){clearInterval(progTimer);progTimer=null;}d
 function renderResults(domain,data,checks,score,plan,counts){
   let h='';
   h+='<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:30px">';
-  h+='<div><span class="eyebrow">Free security report for</span><h2 style="margin:14px 0 4px;font-size:clamp(1.7rem,3.4vw,2.4rem)">'+esc(domain)+'</h2>';
+  h+='<div><p class="muted" style="margin:0">Free security report for</p><h2 style="margin:14px 0 4px;font-size:clamp(1.7rem,3.4vw,2.4rem)">'+esc(domain)+'</h2>';
   h+='<p class="muted" style="margin:0">Scanned '+data.date.toLocaleDateString()+' at '+data.date.toLocaleTimeString()+' · public DNS only</p></div>';
   h+='<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary btn-sm" data-report id="dlReport"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-right:-2px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Download report (PDF)</button>';
   h+='<button class="btn btn-ghost btn-sm" id="rescanBtn">Scan another domain</button></div></div>';
   h+='<div class="score-grid">';
   h+='<div class="score-card" style="background:rgba('+(score.grade==="A"?"34,197,94":(score.grade==="B"||score.grade==="C")?"245,158,11":"244,63,94")+',.08);border-color:'+score.color+'">';
   h+='<div class="grade" style="color:'+score.color+'">'+score.grade+'</div>';
-  h+='<div style="font-family:Sora,sans-serif;font-size:1.4rem;font-weight:600;margin-top:6px">'+score.word+'</div>';
+  h+='<div style="font-family:Sofia Sans Condensed,sans-serif;font-size:1.4rem;font-weight:600;margin-top:6px">'+score.word+'</div>';
   h+='<div class="muted">'+score.pct+'% score</div></div>';
   h+='<div class="card" style="display:flex;flex-direction:column"><h3 style="font-size:1.2rem">Summary</h3>';
   h+='<p class="muted" style="font-size:1.05rem;line-height:1.6">'+plainSummary(score.pct)+'</p>';
@@ -1210,14 +1263,14 @@ function renderResults(domain,data,checks,score,plan,counts){
     h+='<h2 style="font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:6px">Priority action plan</h2>';
     h+='<p class="muted" style="margin-bottom:20px">The most important items to fix, ranked by severity.</p><div class="plan">';
     plan.forEach(function(it){var cls=it.sev==='High'?'high':it.sev==='Medium'?'med':'low';
-      h+='<div class="plan-row"><div><span class="badge '+cls+'">'+it.sev+'</span></div><div><div style="font-family:Sora,sans-serif;font-weight:600">'+esc(it.name)+'</div>';
+      h+='<div class="plan-row"><div><span class="badge '+cls+'">'+it.sev+'</span></div><div><div style="font-family:Sofia Sans Condensed,sans-serif;font-weight:600">'+esc(it.name)+'</div>';
       h+='<div style="margin:6px 0 4px">'+esc(it.fix||'')+'</div><div class="muted" style="font-size:.92rem">'+esc(it.why||'')+'</div></div></div>';});
     h+='</div>';
     h+='<div class="band" style="text-align:left;padding:30px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:46px">';
     h+='<div><h3 style="margin:0 0 6px;font-size:1.3rem">'+(counts.high>0?'Want us to fix this?':'Want a second pair of eyes?')+'</h3><p class="muted" style="margin:0">ResolveCloud can lock down your email security and keep it that way.</p></div>';
-    h+='<button class="btn btn-primary" data-go="book">Book with Team</button></div>';
+    h+='<button class="btn btn-primary" data-go="book">Book a call</button></div>';
   } else {
-    h+='<div class="card" style="text-align:center;background:rgba(34,197,94,.06);border-color:rgba(34,197,94,.3);margin-bottom:40px"><h2 style="font-size:1.6rem">No issues found</h2><p class="muted" style="margin:0">Your domain passes all our public security checks. Want us to keep it that way? <a class="grad-text" data-go="book" style="font-weight:600;cursor:pointer">Book with Team</a>.</p></div>';
+    h+='<div class="card" style="text-align:center;background:rgba(34,197,94,.06);border-color:rgba(34,197,94,.3);margin-bottom:40px"><h2 style="font-size:1.6rem">No issues found</h2><p class="muted" style="margin:0">Your domain passes all our public security checks. Want us to keep it that way? <a class="grad-text" href="#book" data-go="book" style="font-weight:600;cursor:pointer">Book a call</a>.</p></div>';
   }
   h+='<h2 style="font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:6px">Detailed findings</h2>';
   h+='<p class="muted" style="margin-bottom:20px">A complete breakdown of your domain\'s public security posture.</p>';
@@ -1880,7 +1933,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
     {k:['contact','speak','talk to','human','real person','phone','call you','email you','reach'],
      a:"You can email "+EMAIL+", or book a quick call with the team and we'll take it from there.",book:true},
     {k:['hello','hi','hey','good morning','good afternoon'],
-     a:"Hi! 👋 I can help with what we do, pricing, security, coverage and getting started. What would you like to know?"},
+     a:"Hi, I can help with what we do, pricing, security, coverage and getting started. What would you like to know?"},
     {k:['thank','thanks','cheers','great','perfect'],
      a:"You're welcome! Anything else I can help with, or shall I point you to the team for a tailored quote?",book:true}
   ];
@@ -1914,7 +1967,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
   }
   function addBook(){
     var b=document.createElement('button');
-    b.className='rc-book';b.type='button';b.textContent='Book a call →';
+    b.className='rc-book';b.type='button';b.textContent='Book a call';
     b.addEventListener('click',function(){
       var t=document.querySelector('[data-go="book"]');
       if(t)t.click();
@@ -1955,7 +2008,7 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
   function openPanel(){
     panel.hidden=false;toggle.classList.add('open');toggle.setAttribute('aria-expanded','true');
     if(!started){started=true;
-      addMsg("Hi! 👋 I'm the ResolveCloud assistant. Ask me about our services, pricing, security or how to get started — or tap a question below.",'bot');
+      addMsg("Hi, I'm the ResolveCloud assistant. Ask me about our services, pricing, security or how to get started — or tap a question below.",'bot');
       renderChips();
     }
     setTimeout(function(){input.focus();},60);
@@ -1967,6 +2020,34 @@ function RCReportPDF(jsPDF, R, GROUPS, GLOSSARY, plainSummary){
   form.addEventListener('submit',function(e){e.preventDefault();var v=input.value.trim();if(!v)return;input.value='';send(v);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)closePanel();});
 })();
+</script>
+<script>
+/* Home page day strip: starts on the visitor's own local time */
+(function(){
+  var day=document.getElementById('cDay');if(!day)return;
+  var btns=[].slice.call(day.querySelectorAll('button')),say=document.getElementById('cSay'),now=document.getElementById('cNow');
+  function pick(b){btns.forEach(function(x){x.setAttribute('aria-pressed',x===b);});say.textContent='For example: '+b.getAttribute('data-say');}
+  btns.forEach(function(b){b.addEventListener('click',function(){pick(b);});});
+  var d=new Date(),p=function(n){return('0'+n).slice(-2);};
+  now.textContent="It's "+p(d.getHours())+':'+p(d.getMinutes())+" where you are. We're on.";
+  pick(btns[Math.floor(d.getHours()/3)]);
+})();
+</script>
+<script>
+/* Home page domain box: passes the address to the email security checker */
+document.addEventListener('submit',function(e){
+  var f=e.target.closest('[data-quick-check]');if(!f)return;
+  e.preventDefault();
+  var v=f.querySelector('input').value.trim();if(!v)return;
+  go('security');
+  document.getElementById('domainInput').value=v;
+  document.getElementById('scanBtn').click();
+});
+/* Keyboard access for the logo */
+document.querySelectorAll('.logo[data-go]').forEach(function(l){
+  l.tabIndex=0;l.setAttribute('role','link');
+  l.addEventListener('keydown',function(e){if(e.key==='Enter')go('home');});
+});
 </script>
 </body>
 </html>
