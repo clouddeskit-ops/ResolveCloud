@@ -382,7 +382,7 @@
   :root{--bg:#fff;--surface:#fff;--surface-2:#eef4fc;--ink:#0b1b44;--muted:#43507a;--muted-2:#55628a;
     --accent:#1d4fc4;--accent-2:#1d4fc4;--accent-dark:#143a96;--accent-ink:#fff;--accent-soft:#e7effc;--accent-tint:#d5e3fa;
     --line:#cbd7ec;--line-2:#aebfdd;--field:#7185ac;--focus:#f08a24;
-    --radius:4px;--maxw:1200px;--gap:100px;--h1:min(clamp(3.3rem,8.4vw,7.2rem),13.2vw);--h2:clamp(2.3rem,4.6vw,3.9rem)}
+    --radius:4px;--maxw:clamp(1200px,87vw,1720px);--gap:100px;--h1:min(clamp(3.3rem,8.4vw,9.6rem),13.2vw);--h2:clamp(2.3rem,4.6vw,4.6rem)}
 
   body{font-size:1.09rem}
   h1,h2,h3{font-weight:800;letter-spacing:-.012em;line-height:.98}
@@ -395,6 +395,7 @@
   .btn-ghost{border-color:var(--ink)}
   header{background:#fff;backdrop-filter:none;border-bottom:1px solid var(--line)}
   .nav{height:72px}
+  header .wrap{max-width:var(--maxw)}
   .logo .tile{border-radius:4px;box-shadow:none;background:var(--ink);font-size:1.2rem;font-weight:800;width:40px;height:40px}
   .logo .word,.logo .word b{font-size:1.75rem;font-weight:800;letter-spacing:-.01em}
   .nav-links a{font-size:1.04rem;font-weight:500;color:var(--ink);border-radius:0;height:72px;display:flex;align-items:center;padding:0 12px}
@@ -446,6 +447,13 @@
   footer .muted,.foot-grid a,.foot-bottom{color:#bccbea}.foot-grid h5{color:#fff}.foot-grid a:hover{color:#fff}
   footer .logo .word{color:#fff}footer .logo .tile{background:#8ab8f5;color:var(--ink)}
   .foot-bottom{border-color:#30416f}
+  @media(min-width:1500px){
+    body{font-size:1.2rem}
+    .c-hero .lead{font-size:1.45rem}.c-strip button{height:230px;font-size:2rem;padding:18px 22px}
+    .c-say p{font-size:1.5rem}.c-ways a{padding-left:48px;padding-right:48px}.c-ways h3{font-size:2.5rem}
+    .c-bar{height:72px}.lead{font-size:1.35rem}.form-card{max-width:960px}
+    .nav-links a{font-size:1.12rem;padding:0 16px}.btn{font-size:1.14rem}
+  }
   @media(max-width:900px){
     :root{--gap:72px}
     .nav-links a{height:auto;padding:13px 12px}.nav-links a.active{box-shadow:inset 5px 0 0 var(--accent)}
